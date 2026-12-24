@@ -1,0 +1,10 @@
+// Cloudflare Workers (assets estáticos): publica a pasta do site como está, sem build.
+// Domínio: gdluzeletricista.com.br. Depois que o domínio ativar no Worker, trocar workers_dev para false.
+{
+  "name": "gdluz",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "."
+  }
+}

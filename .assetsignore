@@ -1,0 +1,9 @@
+.git
+.wrangler
+wrangler.jsonc
+.assetsignore
+.gitignore
+.nojekyll
+Logo badejo.jpeg
+mockup de exemplo de design.png
+gemini-code-*.html
